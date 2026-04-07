@@ -6,7 +6,7 @@ import { GoogleGenAI } from "@google/genai";
 const app = express();
 const port = 3000;
 const API_URL = "https://api.frankfurter.dev/v1/latest";
-const ai = new GoogleGenAI({ apiKey: "AIzaSyA7aWMkHqPO4yH78s2_yXE3gshg6TiblOs" });
+const ai = new GoogleGenAI({ apiKey: "XXXXXXXXXXXXXXXXXXXX" });
 
 app.use(bodyParser.urlencoded({ extended: true }));
 
